@@ -6,6 +6,7 @@ import "./App.css";
 import Navbar from "./componants/Navbar/Navbar";
 import Banner from "./componants/Banner/Banner";
 import Players from "./componants/players/Players";
+import Card from "./componants/ui/card";
 const fetchPlayer = async () => {
   const res = await fetch("Data.json");
   return res.json();
@@ -28,6 +29,7 @@ function App() {
         >
           <Players playerPromise={playerPromise} />
         </Suspense>
+        
       </section>
     </>
   );

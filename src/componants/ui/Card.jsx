@@ -1,0 +1,41 @@
+// ui/card.jsx
+import { FaFlag, FaUser } from "react-icons/fa";
+
+const Card = ({ player }) => {
+  if (!player) return null;
+
+  return (
+    <div className="card bg-base-100 w-full shadow-sm">
+      <figure>
+        <img src={player.image} alt={player.name ?? "Player"} />
+      </figure>
+      <div className="card-body">
+        <h2 className="card-title">
+          <FaUser /> {player.name}
+        </h2>
+        <div className="flex justify-between gap-2 items-center">
+          <div className="flex gap-2 items-center">
+            <FaFlag />
+            <p>{player.country}</p>
+          </div>
+          <button className="btn">{player.role}</button>
+        </div>
+
+        <div className="divider"></div>
+
+        <h2 className="font-bold">Rating : {player.rating}</h2>
+        <div className="flex justify-between font-bold">
+          <h1>{player.battingStyle}</h1>
+          <h1>{player.bowlingStyle}</h1>
+        </div>
+
+        <div className="card-actions justify-between items-center">
+          <p className="font-semibold">Price: ${player.price}</p>
+          <button className="btn">Choose Player</button>
+        </div>
+      </div>
+    </div>
+  );
+};
+
+export default Card;

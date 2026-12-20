@@ -1,12 +1,13 @@
 import React from 'react';
 import dolleimg from "../../assets/dollar 1.png"
+import logo from "../../assets/logo-footer.png"
 
 const Navbar = () => {
     return (
         <div>
             <div className="navbar bg-base-100 shadow-sm">
   <div className="flex-1">
-    <a className="btn btn-ghost text-xl">daisyUI</a>
+    <a className="btn btn-ghost text-xl"><img className='w-15' src={logo} alt="" srcset="" /></a>
   </div>
   <div className="flex-none">
          <button className="flex justify-between items-center gap-2 font-bold text-xl">
