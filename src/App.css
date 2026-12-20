@@ -1,0 +1,11 @@
+@import "tailwindcss";
+@plugin "daisyui";
+@theme {
+  --font-sans: "Sora", sans-serif;
+}
+
+@layer base {
+  body {
+    font-family: var(--font-sans);
+  }
+}
