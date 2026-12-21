@@ -8,7 +8,7 @@ const Availabls = ({ players }) => {
   return (
     <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
       {list.map((player, ) => (
-        <Card  player={player} />
+        <Card  player={player} key={player.id} />
       ))}
     </div>
   );

@@ -1,5 +1,6 @@
 import React, { use, useState } from "react";
 import Availabls from "../Available/Availabls";
+import Selected from "../Selected/Selected";
 
 const Players = ({ playerPromise }) => {
   const players = use(playerPromise);
@@ -9,7 +10,11 @@ const Players = ({ playerPromise }) => {
     <>
       <div className="  container mx-auto my-[40px] ">
         <div className="flex justify-between  items-center  mb-[20px]">
-          <h2 className=" font-bold text-2xl">Available Players</h2>
+          {selected === "available" ? (
+            <h2 className=" font-bold text-2xl">Available Players</h2>
+          ) : (
+            <h2 className=" font-bold text-2xl">Selected Players (2/6)</h2>
+          )}
           <div className="">
             <button
               onClick={() => setSelected("available")}
@@ -19,13 +24,17 @@ const Players = ({ playerPromise }) => {
             </button>
             <button
               onClick={() => setSelected("Selected")}
-              className={`rounded-l-none rounded-r-xl btn ${selected === "Selected" ? "bg-[#E7FE29]" : "bg-none"}  `}
+              className={`rounded-l-none rounded-r-xl btn ${selected === "Selected" ? "bg-[#E7FE29]" : "bg-none"}`}
             >
               Selected (0)
             </button>
           </div>
         </div>
-        <Availabls players={players} />
+        {selected === "available" ? (
+          <Availabls players={players} />
+        ) : (
+          <Selected></Selected>
+        )}
       </div>
     </>
   );

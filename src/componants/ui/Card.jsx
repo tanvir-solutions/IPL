@@ -1,14 +1,20 @@
 // ui/card.jsx
+import { useState } from "react";
 import { FaFlag, FaUser } from "react-icons/fa";
 
 const Card = ({ player }) => {
   if (!player) return null;
+  const [choose, setChoos] = useState(false);
 
   return (
     <div className="flex flex-1 card bg-base-100 w-full shadow-sm">
       <div>
         <figure>
-          <img className="w-80 h-70 rounded-2xl mt-1" src={player.image} alt={player.name ?? "Player"} />
+          <img
+            className="w-80 h-70 rounded-2xl mt-1"
+            src={player.image}
+            alt={player.name ?? "Player"}
+          />
         </figure>
       </div>
       <div className="card-body">
@@ -33,7 +39,7 @@ const Card = ({ player }) => {
 
         <div className="card-actions justify-between items-center">
           <p className="font-semibold">Price: ${player.price}</p>
-          <button className="btn">Choose Player</button>
+            <button className="btn" onClick={()=>setChoos(true)} >{ choose ? "Selected":"Choose Player"}</button>
         </div>
       </div>
     </div>
