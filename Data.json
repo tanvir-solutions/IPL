@@ -6,7 +6,7 @@
     "role": "Batsman",
     "battingStyle": "Left-hand bat",
     "bowlingStyle": "None",
-    "price": 1200000,
+    "price": 1200,
     "rating": 4.8,
     "image": "https://i.ibb.co.com/s9g01qgx/licensed-image.jpg",
     "timage": "https://i.ibb.co.com/ksz7sH3R/385792-1.webp"
@@ -18,7 +18,7 @@
     "role": "Bowler",
     "battingStyle": "Left-hand bat",
     "bowlingStyle": "Right-arm fast",
-    "price": 950000,
+    "price": 950,
     "rating": 4.6,
     "image": "https://i.ibb.co.com/cKGrqx3c/images.webp"
   },
@@ -29,7 +29,7 @@
     "role": "Batsman",
     "battingStyle": "Right-hand bat",
     "bowlingStyle": "Right-arm medium",
-    "price": 2000000,
+    "price": 200,
     "rating": 4.9,
     "image": "https://i.ibb.co.com/qMHTcR1H/images-1.webp"
   },
@@ -40,7 +40,7 @@
     "role": "All-rounder",
     "battingStyle": "Right-hand bat",
     "bowlingStyle": "Legbreak googly",
-    "price": 1800000,
+    "price": 180,
     "rating": 4.9,
     "image": "https://i.ibb.co.com/rfddSY0d/65748.webp"
   },
@@ -51,7 +51,7 @@
     "role": "All-rounder",
     "battingStyle": "Right-hand bat",
     "bowlingStyle": "Right-arm offbreak",
-    "price": 1650000,
+    "price": 165,
     "rating": 4.7,
     "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%27400%27%20height%3D%27300%27%3E%3Crect%20width%3D%27100%25%27%20height%3D%27100%25%27%20fill%3D%27%23131313%27/%3E%3Ctext%20x%3D%2750%25%27%20y%3D%2750%25%27%20fill%3D%27%23d8a392%27%20font-size%3D%2726%27%20font-family%3D%27sans-serif%27%20dominant-baseline%3D%27middle%27%20text-anchor%3D%27middle%27%3EGlenn%20Maxwell%3C/text%3E%3C/svg%3E"
   },
@@ -62,7 +62,7 @@
     "role": "Bowler",
     "battingStyle": "Right-hand bat",
     "bowlingStyle": "Right-arm fast",
-    "price": 1950000,
+    "price": 195,
     "rating": 5.0,
     "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%27400%27%20height%3D%27300%27%3E%3Crect%20width%3D%27100%25%27%20height%3D%27100%25%27%20fill%3D%27%23131313%27/%3E%3Ctext%20x%3D%2750%25%27%20y%3D%2750%25%27%20fill%3D%27%23923a6c%27%20font-size%3D%2726%27%20font-family%3D%27sans-serif%27%20dominant-baseline%3D%27middle%27%20text-anchor%3D%27middle%27%3EJasprit%20Bumrah%3C/text%3E%3C/svg%3E"
   },
@@ -73,7 +73,7 @@
     "role": "Wicketkeeper Batsman",
     "battingStyle": "Right-hand bat",
     "bowlingStyle": "None",
-    "price": 1100000,
+    "price": 1100,
     "rating": 4.5,
     "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%27400%27%20height%3D%27300%27%3E%3Crect%20width%3D%27100%25%27%20height%3D%27100%25%27%20fill%3D%27%23131313%27/%3E%3Ctext%20x%3D%2750%25%27%20y%3D%2750%25%27%20fill%3D%27%23d8a392%27%20font-size%3D%2726%27%20font-family%3D%27sans-serif%27%20dominant-baseline%3D%27middle%27%20text-anchor%3D%27middle%27%3ELitton%20Das%3C/text%3E%3C/svg%3E"
   },
@@ -84,7 +84,7 @@
     "role": "Wicketkeeper Batsman",
     "battingStyle": "Left-hand bat",
     "bowlingStyle": "None",
-    "price": 1550000,
+    "price": 1550,
     "rating": 4.7,
     "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%27400%27%20height%3D%27300%27%3E%3Crect%20width%3D%27100%25%27%20height%3D%27100%25%27%20fill%3D%27%23131313%27/%3E%3Ctext%20x%3D%2750%25%27%20y%3D%2750%25%27%20fill%3D%27%23923a6c%27%20font-size%3D%2726%27%20font-family%3D%27sans-serif%27%20dominant-baseline%3D%27middle%27%20text-anchor%3D%27middle%27%3ENicholas%20Pooran%3C/text%3E%3C/svg%3E"
   },
