@@ -2,10 +2,12 @@ import React, { use, useState } from "react";
 import Availabls from "../Available/Availabls";
 import Selected from "../Selected/Selected";
 
-const Players = ({ playerPromise }) => {
+const Players = ({ playerPromise, setCoin, coin }) => {
   const players = use(playerPromise);
   const [selected, setSelected] = useState("available");
   console.log(selected);
+  const [selectedpayers,setselectedplayer] =useState([])
+  
   return (
     <>
       <div className="  container mx-auto my-[40px] ">
@@ -31,9 +33,15 @@ const Players = ({ playerPromise }) => {
           </div>
         </div>
         {selected === "available" ? (
-          <Availabls players={players} />
+          <Availabls
+            coin={coin}
+            players={players}
+            setCoin={setCoin}
+            setselectedplayer={setselectedplayer}
+           selectedpayers={selectedpayers} 
+          />
         ) : (
-          <Selected></Selected>
+         <Selected selectedpayers={selectedpayers}  />
         )}
       </div>
     </>

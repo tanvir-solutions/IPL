@@ -1,6 +1,8 @@
 import React from 'react';
 
-const Selected = () => {
+const Selected = ({selectedpayers}) => {
+    console.log
+    (selectedpayers)
     return (
         <div>
             <h1>select players</h1>

@@ -2,9 +2,21 @@
 import { useState } from "react";
 import { FaFlag, FaUser } from "react-icons/fa";
 
-const Card = ({ player }) => {
+const Card = ({ player, setCoin, coin ,setselectedplayer,selectedpayers}) => {
   if (!player) return null;
-  const [choose, setChoos] = useState(false);
+  const [ischoose, setChoos] = useState(false);
+  const handelChoosplayer = () => {
+    let newCoin = coin - player.price
+    if(newCoin >= 0){
+        setCoin(coin - player.price);
+    }else{
+        alert("Not Enough Coin to Parchase player")
+        return
+    }
+      alert(`${player.name} is selected`)
+      setChoos(true);
+      setselectedplayer([...selectedpayers, player])
+  };
 
   return (
     <div className="flex flex-1 card bg-base-100 w-full shadow-sm">
@@ -39,7 +51,13 @@ const Card = ({ player }) => {
 
         <div className="card-actions justify-between items-center">
           <p className="font-semibold">Price: ${player.price}</p>
-            <button className="btn" onClick={()=>setChoos(true)} >{ choose ? "Selected":"Choose Player"}</button>
+          <button
+            className="btn"
+            onClick={handelChoosplayer}
+            disabled={ischoose}
+          >
+            {ischoose ? "Selected" : "Choose Player"}
+          </button>
         </div>
       </div>
     </div>

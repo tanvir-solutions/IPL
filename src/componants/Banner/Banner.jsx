@@ -14,7 +14,8 @@ const Banner = () => {
                  >Assemble Your Ultimate Dream 11 Cricket Team</h2>
                  <h3>Beyond Boundaries Beyond Limits</h3>
                  <br />
-                 <button className="btn bg-[#E7FE29] mb-2">Claim Free Credit</button>
+                 <button className="btn bg-[#E7FE29]
+                  mb-2">Claim Free Credit</button>
            
         </div>
     );
