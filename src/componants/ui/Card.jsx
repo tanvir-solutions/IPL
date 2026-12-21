@@ -5,10 +5,12 @@ const Card = ({ player }) => {
   if (!player) return null;
 
   return (
-    <div className="card bg-base-100 w-full shadow-sm">
-      <figure>
-        <img src={player.image} alt={player.name ?? "Player"} />
-      </figure>
+    <div className="flex flex-1 card bg-base-100 w-full shadow-sm">
+      <div>
+        <figure>
+          <img className="w-80 h-70" src={player.image} alt={player.name ?? "Player"} />
+        </figure>
+      </div>
       <div className="card-body">
         <h2 className="card-title">
           <FaUser /> {player.name}
