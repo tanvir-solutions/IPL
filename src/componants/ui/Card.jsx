@@ -8,7 +8,7 @@ const Card = ({ player }) => {
     <div className="flex flex-1 card bg-base-100 w-full shadow-sm">
       <div>
         <figure>
-          <img className="w-80 h-70" src={player.image} alt={player.name ?? "Player"} />
+          <img className="w-80 h-70 rounded-2xl mt-1" src={player.image} alt={player.name ?? "Player"} />
         </figure>
       </div>
       <div className="card-body">
