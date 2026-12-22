@@ -3,6 +3,8 @@ import "./App.css";
 import Navbar from "./componants/Navbar/Navbar";
 import Banner from "./componants/Banner/Banner";
 import Players from "./componants/players/Players";
+import { ToastContainer } from "react-toastify";
+import "react-toastify/dist/ReactToastify.css";
 const fetchPlayer = async () => {
   const res = await fetch("Data.json");
   return res.json();
@@ -26,7 +28,8 @@ function App() {
         >
           <Players playerPromise={playerPromise} setCoin={setCoin} coin={coin}/>
         </Suspense>
-        
+        {/**react toastify */}
+        <ToastContainer position="top-right" autoClose={2000} />
       </section>
     </>
   );

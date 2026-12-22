@@ -22,7 +22,11 @@ const Selected = ({ selectedpayers, setselectedplayer, coin,
 
   return (
     <div>
-      {selectedpayers.map((Players, index) => {
+      {selectedpayers.length === 0?<div className="m-20 grid gap-5">
+        <h2 className="text-center items-center text-3xl font-semibold">No Data Available</h2>
+        <p className="text-center text-xl">Go To Available ti select players</p>
+      </div>
+      :  selectedpayers.map((Players, index) => {
         return (
           <div
             key={index}

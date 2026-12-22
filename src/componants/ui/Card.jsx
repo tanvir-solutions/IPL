@@ -1,6 +1,7 @@
 // ui/card.jsx
 import { useState } from "react";
 import { FaFlag, FaUser } from "react-icons/fa";
+import { toast } from "react-toastify";
 
 const Card = ({ player, setCoin, coin ,setselectedplayer,selectedpayers}) => {
   if (!player) return null;
@@ -10,10 +11,11 @@ const Card = ({ player, setCoin, coin ,setselectedplayer,selectedpayers}) => {
     if(newCoin >= 0){
         setCoin(coin - player.price);
     }else{
-        alert("Not Enough Coin to Parchase player")
+        toast.error("Not Enough Coin to Parchase player")
         return
     }
-      alert(`${player.name} is selected`)
+      
+      toast(`${player.name} is selected`)
       setChoos(true);
       setselectedplayer([...selectedpayers, player])
   };
