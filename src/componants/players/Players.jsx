@@ -15,7 +15,7 @@ const Players = ({ playerPromise, setCoin, coin }) => {
           {selected === "available" ? (
             <h2 className=" font-bold text-2xl">Available Players</h2>
           ) : (
-            <h2 className=" font-bold text-2xl">Selected Players (2/6)</h2>
+            <h2 className=" font-bold text-2xl">Selected Players ({selectedpayers.length}/{players.length})</h2>
           )}
           <div className="">
             <button
@@ -28,7 +28,7 @@ const Players = ({ playerPromise, setCoin, coin }) => {
               onClick={() => setSelected("Selected")}
               className={`rounded-l-none rounded-r-xl btn ${selected === "Selected" ? "bg-[#E7FE29]" : "bg-none"}`}
             >
-              Selected (0)
+              Selected ({selectedpayers.length})
             </button>
           </div>
         </div>
