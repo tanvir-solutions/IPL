@@ -35,13 +35,14 @@ const Players = ({ playerPromise, setCoin, coin }) => {
         {selected === "available" ? (
           <Availabls
             coin={coin}
-            players={players}
             setCoin={setCoin}
+            players={players}
             setselectedplayer={setselectedplayer}
            selectedpayers={selectedpayers} 
           />
         ) : (
-         <Selected selectedpayers={selectedpayers}  />
+         <Selected selectedpayers={selectedpayers} setselectedplayer={setselectedplayer}  coin={coin}
+            setCoin={setCoin} />
         )}
       </div>
     </>
